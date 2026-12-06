@@ -12,10 +12,15 @@ const ROLES = [
     logoAlt: "Evolvyx Labs logo",
     logoWidth: 270,
     logoHeight: 270,
-    title: "Associate Software Engineer",
+    title: "Associate Software Engineer (AI/ML)",
     period: "Oct 2026 — Present",
-    bullets: [],
-    tags: [],
+    bullets: [
+      "Builds core features for a live production AI visibility platform (LLM and Agentic SEO), owning backend logic in Django and the Next.js frontend.",
+      "Built an MCP integration exposing 47 product features as tools, so AI agents and LLM clients can operate the whole platform.",
+      "Cut first-load time on the main profile pages from 4s to under 1.5s using server-side Redis caching and optimistic prefetching, with instant loads on repeat visits.",
+      "Runs QA on every feature he ships, testing end to end before release, and manages code through GitLab merge requests and CI/CD pipelines.",
+    ],
+    tags: ["Django", "Next.js", "MCP", "Redis", "GitLab CI/CD"],
   },
   {
     company: "Systems Limited",
@@ -23,8 +28,8 @@ const ROLES = [
     logoAlt: "Systems Limited logo",
     logoWidth: 264,
     logoHeight: 111,
-    title: "GenAI Engineer Intern",
-    period: "Jun 2026 — Oct 2026",
+    title: "GenAI Engineer",
+    period: "Jun 2026 — Sep 2026",
     bullets: [
       "Built a retail conversational agent for a high-end fashion brand, owning the backend end to end — database design and ORM integration.",
       "Designed an orchestrator that routes incoming queries between two sub-agents: one tuned for heavy, complex reasoning and one for fast, simple lookups.",
@@ -39,7 +44,7 @@ const ROLES = [
     logoAlt: "Netsol logo",
     logoWidth: 214,
     logoHeight: 241,
-    title: "AI/ML Engineer Intern",
+    title: "AI/ML Engineer",
     period: "Jun 2025 — Aug 2025",
     bullets: [
       "Built an end-to-end web application — FastAPI backend, React frontend — from scratch.",

@@ -1,9 +1,9 @@
 {
   "name": "Aurangzaib Shehzad Awan",
   "top_projects": ["AI Stylist", "AI Assistant", "MentorAI"],
-  "title": "GenAI Engineer (Agentic Systems)",
+  "title": "AI Engineer (Agentic Systems)",
   "location": "Lahore, Pakistan",
-  "bio": "GenAI Engineer specializing in multi-agent systems, RAG pipelines, and production-ready LLM applications. Experienced in building and deploying intelligent systems using modern LLM frameworks and MLOps tooling.",
+  "bio": "AI Engineer specializing in multi-agent systems, RAG pipelines, and production-ready LLM applications. Experienced in building and deploying intelligent systems using modern LLM frameworks and MLOps tooling. Also works full stack: Python backends (FastAPI, Django) with React/Next.js frontends, and uses AI-assisted coding tools daily.",
   "contact": {
     "email": "aurangzaibshehzadawan@gmail.com",
     "phone": "+92 307 9776729",
@@ -17,9 +17,21 @@
   },
   "experience": [
     {
-      "role": "GenAI Engineer Intern",
+      "role": "Associate Software Engineer (AI/ML)",
+      "company": "Evolvyx Labs",
+      "dates": "Oct 2026 - Present",
+      "bullets": [
+        "Builds core features for a live production AI visibility platform (LLM and Agentic SEO), owning backend logic in Django and the Next.js frontend.",
+        "Built an MCP integration exposing 47 product features as tools, so AI agents and LLM clients can operate the whole platform.",
+        "Cut first-load time on the main profile pages from 4s to under 1.5s using server-side Redis caching and optimistic prefetching, with instant loads on repeat visits.",
+        "Runs QA on every feature he ships, testing end to end before release.",
+        "Manages code through GitLab with merge requests and CI/CD pipelines."
+      ]
+    },
+    {
+      "role": "GenAI Engineer",
       "company": "Systems Limited",
-      "dates": "June 2026 - Oct 2026",
+      "dates": "Jun 2026 - Sep 2026",
       "bullets": [
         "Built a multi-agent conversational system for a high-end fashion brand: a browser agent handling routine product and catalog queries, and a case-solver agent handling complex, high-caliber requests.",
         "Defined the routing logic between agents so query complexity determined which agent handled the request, keeping simple lookups cheap and reserving deeper reasoning for hard cases.",
@@ -27,7 +39,7 @@
       ]
     },
     {
-      "role": "AI/ML Engineer Intern",
+      "role": "AI/ML Engineer",
       "company": "Netsol",
       "dates": "Jun 2025 - Aug 2025",
       "bullets": [
@@ -52,10 +64,12 @@
       "subtitle": "This agent — a LangGraph-powered talking resume",
       "github_repo": "agentic-resume",
       "note": null,
-      "tech_stack": ["LangGraph", "LangChain", "FastAPI", "Next.js", "PostgreSQL", "Groq"],
+      "tech_stack": ["LangGraph", "LangChain", "FastAPI", "Next.js", "PostgreSQL", "Groq", "Neon", "Vercel"],
       "bullets": [
         "Built this multi-node LangGraph agent — classify, github-fetch, and qa nodes — that routes visitor questions and answers as a talking resume.",
-        "Persists conversation history in Postgres via a custom message-log table, deployed on Vercel with Neon as the database."
+        "Persists conversation history in Postgres via a custom message-log table, deployed on Vercel with Neon as the database.",
+        "Lets recruiters explore his projects, view his CV, and email him directly from the chat.",
+        "Includes a job-description matcher (match score, matched skills, gaps) and Cal.com call booking. Built with Claude Code."
       ]
     },
     {
@@ -104,11 +118,13 @@
     }
   ],
   "skills": {
-    "llm_genai": ["LLaMA", "QLoRA", "PEFT", "bitsandbytes", "HuggingFace Transformers", "SFTTrainer", "LangGraph"],
+    "llm_genai": ["LLaMA", "QLoRA", "PEFT", "bitsandbytes", "HuggingFace Transformers", "SFTTrainer", "LangGraph", "LangChain", "MCP"],
     "rag_vector_db": ["Qdrant", "PG-Vector", "hybrid retrieval", "reranking", "pdfplumber", "PyMuPDF4LLM", "chunking strategies"],
     "ml_dl": ["PyTorch", "NumPy", "Pandas", "HuggingFace"],
-    "mlops_deployment": ["MLflow", "Docker", "FastAPI", "AWS Lambda"],
+    "mlops_deployment": ["MLflow", "Docker", "FastAPI", "AWS Lambda", "GitLab CI/CD"],
+    "backend": ["Django", "FastAPI", "REST APIs", "Redis", "ORM"],
     "frontend_db": ["React", "Next.js", "PostgreSQL", "Mongo"],
-    "programming": ["Python", "C++", "GitHub"]
+    "programming": ["Python", "C++", "JavaScript", "GitHub", "GitLab"],
+    "ai_coding_tools": ["Cursor", "GitHub Copilot", "Claude", "Claude Code"]
   }
 }
